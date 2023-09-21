@@ -1,6 +1,6 @@
 # Sprint 1
 ## Team members
-
+Zhuohong Yang - 40125950, Alimurat Dinchdonmez - 40245310, Assane Dieng - 40164595, Mann Patel - 40187056.
 ## Project Approach and Technology
 ## User Stories
 1) Homebuyer: As a homebuyer, I want to efficiently search for properties based on specific criteria, such as location, price range, number of bedrooms, and amenities. Additionally, I want the ability to save my favourite listings for future reference and comparison. To enhance my property search experience, I would like to view property locations on a map, making it easier to assess their proximity to important landmarks and neighbourhoods. Lastly, I need the convenience of requesting property viewings through the system.
