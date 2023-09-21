@@ -2,6 +2,7 @@
 ## Team members
 Zhuohong Yang - 40125950, Alimurat Dinchdonmez - 40245310, Assane Dieng - 40164595, Mann Patel - 40187056.
 ## Project Approach and Technology
+For this Full stack web development project, we are planning to use NextJs to help us achieve the end goal. We are going to use Mongodb as our database and Tailwind CSS (bootstrap) to help us feature the website so we don't have to deal with custome CSS at all. We will also use bcrypt to secure our data password (hashing password), we will create two types of account, one is for normal users and the other one is for brokers. (But this can be change as well since we want to let users to post the property on our website as well)
 ## User Stories
 1) Homebuyer: As a homebuyer, I want to efficiently search for properties based on specific criteria, such as location, price range, number of bedrooms, and amenities. Additionally, I want the ability to save my favourite listings for future reference and comparison. To enhance my property search experience, I would like to view property locations on a map, making it easier to assess their proximity to important landmarks and neighbourhoods. Lastly, I need the convenience of requesting property viewings through the system.
 
