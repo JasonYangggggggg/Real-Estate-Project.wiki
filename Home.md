@@ -11,33 +11,5 @@ Jason:
 Assane:
 Ali:
 Alimurat:
-## Meeting Minutes
-**Meeting minute 1	19/09/2023  5:00pm**
-
-Attendees: Jason, Assane, Mann, Alimurat
-
-Objectives clarification
-tools that we’re gonna use
-Team member roles distribution
-Decided work scope
-Separate tasks for sprint 1
-Meeting Next tuesday(?)
-
-**Meeting minute 2	20/09/2023  5:00pm**
-
-Attendees: Jason, Assane, Mann, Alimurat
-
-Verification of the advancement of the tasks
-clarification made about roles
-
-**Meeting minute 3	21/09/2023  4:15pm**
-
-
-Attendees: Jason, Assane, Mann, Alimurat, Alex
-
-Verifying the components of the sprint 1 evaluations
-Organize the future details of the projects 
-Formatting previous tasks done
-Tasks distribution to each member assigned according to the Task Breakdown
 
 ## Organization and Presentation
