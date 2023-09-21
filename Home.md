@@ -20,3 +20,5 @@ Jason:
 Assane:
 Ali:
 Alimurat:
+## Meeting Minutes
+## Organization and Presentation
