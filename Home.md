@@ -15,7 +15,12 @@ In Sprint 2 wikis
 ## Task Break Down:
 to add
 ## Detailed Log:
-to add
+Sprint 1 contribution:
+Zhuohong Yang - Project approach and technology,task break down correction.
+Assane - Task breakdown, plan for next sprint.
+Alimurat- User Story,Wikis 
+Mann - User story.
+Alex Tong - Project approach and technnology, github formatting,task break down correction.
 
 ## Meeting Minutes:
 In the meeting minutes folder in Code section
