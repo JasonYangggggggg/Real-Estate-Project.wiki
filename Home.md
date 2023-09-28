@@ -7,15 +7,18 @@
 3) Broker: As a real estate broker, I require a safe and effective method to make property purchase offers on my customers' behalf and monitor their progress. I want to securely log in, and submit offers that include pricing and property information. Moreover, I need to browse a list of submitted offers with clear statuses and get instant alerts when an offer changes. I'd also like to be able to organize property visits, manage property listings, find properties that meet client preferences, examine and manage homebuyer offers, and manage property visit schedules. My workflow will be streamlined, and clients will be happier.
 
 4) System Administrator: As a System Administrator, I need a comprehensive CRUD (Create, Read, Update, Delete) functionality for managing broker profiles efficiently.Therefore, to ensure accurate data entry, secure the login page, view and change broker data, inactive marking of brokers and deletion of broker profiles all should be included with careful validation. Furthermore, I need to be able to generate administrative reports, maintain data integrity, search, filter, and track changes to broker profiles.
-## Project Approach and Technology
-For this Full stack web development project, we are planning to use NextJs to help us achieve the end goal. We are going to use MongoDB as our database and Tailwind CSS (bootstrap) to help us feature the website so we don't have to deal with custom CSS at all. We will also use bcrypt to secure our data password (hashing password), we will create two types of accounts, one is for normal users and the other one is for brokers. (But this can be changed as well since we want to let users post the property on our website as well)
+
 
 ## Plan for Sprint 2:
 In Sprint 2 wikis
 
 ## Task Break Down:
 
-##Detailed Log
+##Detailed Log:
+
+
+##Meeting Minutes:
+In the meeting minutes file
 
 ## Rules and Management
  -> Zhuohong Yang & Mann Patel -> Code Viewer (Manager & Developer)
