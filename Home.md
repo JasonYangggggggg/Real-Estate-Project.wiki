@@ -102,12 +102,13 @@ Sprint 1 contribution:
 | Alex Tong |  GitHub formatting,task break down correction |
 
 
-| First Header  | Second Header |
+| NAME | TASK |
 | ------------- | ------------- |
+| Zhuohong Yang  | Content Cell  |
+| Alimurat Dinchdonmez  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
-## Meeting Minutes:
 In the meeting minutes folder in Code section
 
 ## Rules and Management
