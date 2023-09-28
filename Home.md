@@ -94,21 +94,15 @@ Together -> For System Administrator:
 ## Detailed Log:
 Sprint 1 contribution:
 
-|:-------------|----------| :--- |
-| Zhuohong Yang | Project approach and technology,task break down correction|
-| Alimurat Dinchdonmez |  User Stories, Wikis setting |
-| Assane Dieng |  Task breakdown, plan for next sprint|
-| Mann Patel |  User Stories |
-| Alex Tong |  GitHub formatting,task break down correction |
-
-
 | NAME | TASK |
 | ------------- | ------------- |
-| Zhuohong Yang  | Content Cell  |
-| Alimurat Dinchdonmez  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Zhuohong Yang  | Project approach and technology,task break down correction  |
+| Alimurat Dinchdonmez  | User Stories, Wikis setting, meeting minutes  |
+| Assane Dieng  | Task breakdown, plan for next sprint, meeting minutes  |
+| Mann Patel   | User Stories  |
+| Alex Tong  | GitHub formatting,task break down correction  |
+
+## Meeting minutes
 In the meeting minutes folder in Code section
 
 ## Rules and Management
