@@ -18,7 +18,7 @@ to add
 to add
 
 ## Meeting Minutes:
-In the meeting minutes file
+In the meeting minutes folder in Code section
 
 ## Rules and Management
  -> Zhuohong Yang & Mann Patel -> Code Viewer (Manager & Developer)
