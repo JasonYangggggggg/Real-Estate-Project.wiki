@@ -94,14 +94,11 @@ Together -> For System Administrator:
 ## Detailed Log:
 Sprint 1 contribution:
 
-Zhuohong Yang - Project approach and technology,task break down correction.
-
-Assane - Task breakdown, plan for next sprint.
-
-Alimurat- User Story,Wikis 
-Mann - User story.
-
-Alex Tong - Project approach and technnology, github formatting,task break down correction.
+| Zhuohong Yang | Project approach and technology,task break down correction|
+| Alimurat Dinchdonmez |  User Stories, Wikis setting |
+| Assane Dieng |  Task breakdown, plan for next sprint|
+| Mann Patel |  User Stories |
+| Alex Tong |  GitHub formatting,task break down correction |
 
 ## Meeting Minutes:
 In the meeting minutes folder in Code section
