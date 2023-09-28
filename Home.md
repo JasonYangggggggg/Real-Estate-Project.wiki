@@ -13,9 +13,9 @@
 In Sprint 2 wikis
 
 ## Task Break Down:
-
+to add
 ## Detailed Log:
-
+to add
 
 ## Meeting Minutes:
 In the meeting minutes file
