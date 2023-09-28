@@ -14,10 +14,10 @@ In Sprint 2 wikis
 
 ## Task Break Down:
 
-##Detailed Log:
+## Detailed Log:
 
 
-##Meeting Minutes:
+## Meeting Minutes:
 In the meeting minutes file
 
 ## Rules and Management
