@@ -10,7 +10,7 @@
 
 
 ## Plan for Sprint 2:
-In [Sprint 2](../"Sprint 2") Wikis.
+In [Sprint 2](https://github.com/JasonYangggggggg/FK-X-Green-SOEN341-ProjectF2023/wiki/Sprint-2) Wikis.
 
 ## Task Break Down:
 
