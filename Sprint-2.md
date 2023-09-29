@@ -13,8 +13,7 @@ This table is the tasks for the Sprint 2 that are needed to be done
 | Frontend features modification using Tailwind CSS | Although it should be a continuous process, the frontend can initially be changed in a week  (October 4th to October 11th) |
 | Setup backend schema | Can be done in a week (October 4th to October 11th) |
 | Create React components for listing cards | Developing these components might take about a week  (October 6th to October 13th) |
-| Frontend features modification using Tailwind CSS | Ongoing frontend work, but initial implementation can be completed in a week (October 11th to October 18th)
- |
+| Frontend features modification using Tailwind CSS | Ongoing frontend work, but initial implementation can be completed in a week (October 11th to October 18th)|
 | Create like or dislike functionalities | This might take a week (October 11th to October 18th)  |
 | Create favorite page and endpoint for users | Developing these features can take approximately 2 weeks (October 11th to October 25th) |
 | Frontend features for the favorite page using Tailwind CSS | Ongoing front-end work, with a week for initial deployment (October 18th to October 25th) |
