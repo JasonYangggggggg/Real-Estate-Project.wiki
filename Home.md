@@ -100,7 +100,7 @@ Sprint 1 Contributions:
 | Alex Tong  | Comparative analysis, GitHub formatting |
 
 ## Meeting minutes
-In the [meeting minutes]() folder.
+In the [meeting minutes](https://github.com/JasonYangggggggg/FK-X-Green-SOEN341-ProjectF2023/tree/main/FK-X%20green_Sprint-1) folder.
 
 ## Rules and Management  
   Zhuohong Yang & Mann Patel → Code Viewer (Manager & Developer)  
