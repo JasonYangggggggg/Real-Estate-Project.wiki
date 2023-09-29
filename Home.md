@@ -10,7 +10,7 @@
 
 
 ## Plan for Sprint 2:
-In [Sprint 2]() Wikis.
+In [Sprint 2](../"Sprint 2") Wikis.
 
 ## Task Break Down:
 
