@@ -47,7 +47,7 @@ A viewing page is created where users can make property viewing requests. Releva
 | Alex Tong  |  |
 
 ## Detailed Log:
-Sprint 1 Contributions:
+Sprint 2 Contributions:
 
 | NAME | TASK |
 | ------------- | ------------- |
