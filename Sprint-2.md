@@ -46,3 +46,14 @@ A viewing page is created where users can make property viewing requests. Releva
 | Mann Patel   | |
 | Alex Tong  |  |
 
+## Detailed Log:
+Sprint 1 Contributions:
+
+| NAME | TASK |
+| ------------- | ------------- |
+| Zhuohong Yang  | Project approach and technology, task breakdown correction |
+| Alimurat Dinchdonmez  | User Stories, Wikis setting, meeting minutes |
+| Assane Dieng  | Task breakdown, plan for next sprint, meeting minutes |
+| Mann Patel   | User Stories |
+| Alex Tong  | Comparative analysis, GitHub formatting |
+
