@@ -37,3 +37,12 @@ A viewing page is created where users can make property viewing requests. Releva
 
 ## Sprint Planning for Sprint 3
 
+## Peer Evaluation
+| NAME | GRADE |
+| ------------- | ------------- |
+| Zhuohong Yang  | 0.5 |
+| Alimurat Dinchdonmez  |  |
+| Assane Dieng  |  |
+| Mann Patel   | |
+| Alex Tong  |  |
+
