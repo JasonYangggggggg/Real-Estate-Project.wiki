@@ -34,3 +34,6 @@ A viewing page is created where users can make property viewing requests. Releva
 > The backend database must be completed prior to implementing requests visits for properties.  
 ## CRUD operations on properties
 ## CRUD operations on brokers 
+
+## Sprint Planning for Sprint 3
+
