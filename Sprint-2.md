@@ -51,8 +51,8 @@ Sprint 2 Contributions:
 
 | NAME | TASK |
 | ------------- | ------------- |
-| Zhuohong Yang  | Project approach and technology, task breakdown correction |
-| Alimurat Dinchdonmez  | User Stories, Wikis setting, meeting minutes |
+| Zhuohong Yang  | FullStack, MongoDB, FrontPage |
+| Alimurat Dinchdonmez  | BackEnd, Wikis setting, meeting minutes |
 | Assane Dieng  | Task breakdown, plan for next sprint, meeting minutes |
 | Mann Patel   | User Stories |
 | Alex Tong  | Comparative analysis, GitHub formatting |
