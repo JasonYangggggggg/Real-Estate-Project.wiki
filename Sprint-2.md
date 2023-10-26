@@ -53,7 +53,7 @@ Sprint 2 Contributions:
 | ------------- | ------------- |
 | Zhuohong Yang  | FullStack, MongoDB, FrontPage |
 | Alimurat Dinchdonmez  | BackEnd, Wikis setting, meeting minutes |
-| Assane Dieng  | Task breakdown, plan for next sprint, meeting minutes |
-| Mann Patel   | User Stories |
-| Alex Tong  | Comparative analysis, GitHub formatting |
+| Assane Dieng  | BackEnd, meeting minutes, |
+| Mann Patel   | User Story for Sprint 3, |
+| Alex Tong  | FrontEnd, |
 
