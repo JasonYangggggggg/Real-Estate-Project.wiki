@@ -52,8 +52,8 @@ Sprint 2 Contributions:
 | NAME | TASK |
 | ------------- | ------------- |
 | Zhuohong Yang  | FullStack, MongoDB, FrontPage |
-| Alimurat Dinchdonmez  | BackEnd, Wikis setting, meeting minutes |
+| Alimurat Dinchdonmez  | BackEnd, Wikis setting, meeting minutes, front end for login/register pages |
 | Assane Dieng  | Read Property implementation: get the data from the backend and display it to the frontend |
 | Mann Patel   | User Story for Sprint 3, |
-| Alex Tong  | FrontEnd, |
+| Alex Tong  | FrontEnd (dropped the class) |
 
