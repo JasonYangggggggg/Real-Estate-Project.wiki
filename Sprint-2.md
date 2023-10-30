@@ -41,10 +41,10 @@ A viewing page is created where users can make property viewing requests. Releva
 | NAME | GRADE |
 | ------------- | ------------- |
 | Zhuohong Yang  | 0.5 |
-| Alimurat Dinchdonmez  |  |
-| Assane Dieng  |  |
-| Mann Patel   | |
-| Alex Tong  |  |
+| Alimurat Dinchdonmez  | 0.5 |
+| Assane Dieng  | 0.5 |
+| Mann Patel   |0.5 |
+| Alex Tong  | Dropped the class |
 
 ## Detailed Log:
 Sprint 2 Contributions:
