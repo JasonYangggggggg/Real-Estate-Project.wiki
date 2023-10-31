@@ -99,43 +99,6 @@ Sprint 1 Contributions:
 | Mann Patel   | User Stories |
 | Alex Tong  | Comparative analysis, GitHub formatting |
 
-# Sprint 3
-## User Stories
-1. As a homebuyer, I want to be able to search for brokers present on the platform.
-2. As a homebuyer, I want to be able to submit an offer to buy a property listed on the website.
-3. As a broker, I want to be able to manage offers so that I can view, accept or reject an offer.
-4. As a property owner, I want to be able to view any offers.
-
-## Task Breakdown
->  As a homebuyer, I want to be able to search for brokers present on the platform.
- Broker Search Functionality: (3)
-
-* Implement a search bar for brokers.
-* Backend setup for broker search.
-* Frontend features modification using Tailwind CSS.
-
-> As a homebuyer, I want to be able to submit an offer to buy a property listed on the website.
-Offer Submission: (4)
- * Create an offer submission form.
-*  Backend setup for offer submission.
-*  Frontend features modification using Tailwind CSS.
-*  Implement validation for offer submission.
-
-> As a broker, I want to be able to manage offers so that I can view, accept or reject an offer.
-Offer Management: (5)
- * Create a dashboard for managing offers.
-*  Backend setup for offer management.
-*  Frontend features modification using Tailwind CSS.
-*  Implement validation for offer management.
-*  Implement email notifications for offer status changes.
-
-> As a property owner, I want to be able to view any offers.
-Offer Viewing: (3)
-*  Create a dashboard for viewing offers.
-*  Backend setup for offer viewing.
-*  Frontend features modification using Tailwind CSS.
-
---Tasks assigned in Issues--
 
 ## Meeting minutes
 In the [meeting minutes](https://github.com/JasonYangggggggg/FK-X-Green-SOEN341-ProjectF2023/tree/main/FK-X%20green_Sprint-1) folder.
