@@ -1,5 +1,5 @@
 ## Detailed Log:
-Sprint 2 Contributions:
+Sprint 3 Contributions:
 
 | NAME | TASK |
 | ------------- | ------------- |
