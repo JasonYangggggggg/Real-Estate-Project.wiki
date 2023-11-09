@@ -6,4 +6,4 @@ Sprint 3 Contributions:
 | Zhuohong Yang  | HomeBuyer, broker accounts, defining the functionality for each different accounts, backend, implements front end, listing page for each ID |
 | Alimurat Dinchdonmez  | Frontend, Wikis setting, meeting minutes, Search for brokers |
 | Assane Dieng  | Submit offer with the request button |
-| Mann Patel   | Acceptence tests |
+| Mann Patel   | Acceptence tests,User Stories |
